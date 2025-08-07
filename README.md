@@ -1,16 +1,11 @@
-# currency
+# CurrencyPrice
 
-A new Flutter project.
+Receive online currency prices from API
 
-## Getting Started
+## 📱 Screenshots
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<p float="left">
+  <img src="currency_page1.jpg" width="30%" />
+  <img src="currency_page2.jpg" width="30%" />
+  <img src="currency_page3.jpg" width="30%" />
+</p>
